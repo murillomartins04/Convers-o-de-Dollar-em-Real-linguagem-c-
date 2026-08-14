@@ -1,22 +1,21 @@
-
 #include <stdio.h>
 
-// Conversão de Dólares em reais
+int main()
+ {
+       float dolar = 0; 
+       float cotacao = 0;
+       float conversao = 0;
 
-#include <stdio.h>
-
-int main() {
-    float dolar, cotacao, real;
-
-    printf("Digite o valor em dolares: ");
-    scanf("%f", &dolar);
-
-    printf("Digite a cotacao atual do dolar: ");
-    scanf("%f", &cotacao);
-
-    real = dolar * cotacao;
-
-    printf("O valor em reais e: R$ %.2f\n", real);
-
+       printf("Digite quanto voce tem na carteira para converção em dolar?");
+       scanf("%f" , &dolar);
+       
+       printf("digite a cotação do dolar hoje.");
+       scanf("%f", &cotacao);
+       
+       dolar * cotacao = conversao;
+       
+       printf(conversao);
+    
     return 0;
-}
+    
+ }
